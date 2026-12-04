@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # E-Commerce Product Return Prediction System using CI/CD
 
 An end-to-end Machine Learning Operations (MLOps) project that predicts whether an e-commerce product order will be returned or retained. The project integrates automated data preprocessing, feature engineering, dual-model training (Logistic Regression vs. Random Forest), model selection based on F1-score, FastAPI deployment, Pytest test automation, containerization with Docker, and automated CI/CD using GitHub Actions publishing to GitHub Container Registry (GHCR).
@@ -364,3 +365,6 @@ Use this checklist during your practical exam presentation to ensure all require
 | **10**| **GitHub Actions Pipeline Success** | GitHub Actions execution page showing green checkmarks on both jobs. | `[ ]` GitHub Actions run summary page |
 | **11**| **GHCR Package Publication** | Repository Packages section showing published container image tag `latest`. | `[ ]` GitHub Packages registry page |
 | **12**| **Live Container API Testing** | Running container locally and testing `/predict` with curl / Postman. | `[ ]` Response JSON with prediction & probability |
+=======
+# customer-churn-prediction-cicd
+>>>>>>> edb406f9cc76794fdab8a3ea517ad89e0ad262fe
